@@ -1,0 +1,66 @@
+/* You can add global styles to this file, and also import other style files */
+/* ===== Reset / Base ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --font-family: system-ui, Arial, sans-serif;
+
+  --font-size-base: 16px;
+  --line-height-base: 1.5;
+
+  --container-width: 1200px;
+  --container-padding: 16px;
+
+  --border-radius: 6px;
+  --transition-speed: 0.3s;
+
+  --z-header: 1000;
+  --z-modal: 2000;
+}
+
+
+/* ===== Body Base ===== */
+html {
+  font-size: var(--font-size-base);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  line-height: var(--line-height-base);
+}
+
+/* ===== Responsive Breakpoints ===== */
+
+/* Tablet */
+@media (max-width: 992px) {
+  :root {
+    --font-size-base: 15px;
+    --container-padding: 12px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  :root {
+    --font-size-base: 14px;
+    --container-padding: 10px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  :root {
+    --font-size-base: 13px;
+  }
+}
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
