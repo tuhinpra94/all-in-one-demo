@@ -1,0 +1,10 @@
+.headerContainer{
+    display: flex;
+    gap: 0.325rem;
+    align-items: center;
+    justify-content: end;
+    margin: 10px;
+    background: rgb(219, 213, 213);
+    height: 4rem;
+    padding-right: 1rem;
+}

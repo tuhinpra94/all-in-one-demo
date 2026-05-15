@@ -1,4 +1,7 @@
-<div class="container">
+<div>
+  <app-header></app-header>
+</div>
+<div class="container-fluid">
   <div class="sidebar">
     <div>
       <ul>
@@ -9,10 +12,33 @@
       </ul>
     </div>
   </div>
+
   <div class="main-content">
     <nav>
-      <h1>Main Content Area</h1>
+      <div class="nav nav-tabs" id="nav-tab" role="tablist">
+        <button class="nav-link active" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#nav-contact" type="button"
+          role="tab" aria-controls="nav-contact" aria-selected="true">Contact Me</button>
+        <button class="nav-link" id="nav-table-tab" data-bs-toggle="tab" data-bs-target="#nav-table" type="button"
+          role="tab" aria-controls="nav-table" aria-selected="false">Tables</button>
+        <button class="nav-link" id="nav-form-tab" data-bs-toggle="tab" data-bs-target="#nav-form" type="button"
+          role="tab" aria-controls="nav-form" aria-selected="false">Forms</button>
+        <button class="nav-link" id="nav-disabled-tab" data-bs-toggle="tab" data-bs-target="#nav-disabled" type="button"
+          role="tab" aria-controls="nav-disabled" aria-selected="false" disabled>Disabled</button>
+      </div>
     </nav>
-    <app-reactive-form></app-reactive-form>
+    <div class="tab-content" id="nav-tabContent">
+      <div class="tab-pane fade show active" id="nav-contact" role="tabpanel" aria-labelledby="nav-contac-tab" tabindex="0">
+
+      </div>
+      <div class="tab-pane fade" id="nav-table" role="tabpanel" aria-labelledby="nav-table-tab" tabindex="0">
+
+      </div>
+      <div class="tab-pane fade" id="nav-form" role="tabpanel" aria-labelledby="nav-form-tab" tabindex="0">
+        <app-reactive-form></app-reactive-form>
+      </div>
+      <div class="tab-pane fade" id="nav-disabled" role="tabpanel" aria-labelledby="nav-disabled-tab" tabindex="0">
+
+      </div>
+    </div>
   </div>
 </div>

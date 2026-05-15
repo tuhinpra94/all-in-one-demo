@@ -1,5 +1,9 @@
 /* You can add global styles to this file, and also import other style files */
 /* ===== Reset / Base ===== */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 *,
 *::before,
 *::after {
@@ -12,18 +16,57 @@ html {
 
 :root {
   --font-family: system-ui, Arial, sans-serif;
-
+  --font-family2: "Times New Roman", Georgia, serif;
   --font-size-base: 16px;
   --line-height-base: 1.5;
 
-  --container-width: 1200px;
-  --container-padding: 16px;
+  --nav-tab-font-family1:"Playfair Display", serif;
+  --nav-tab-font-family2:"Dancing Script", cursive;
 
-  --border-radius: 6px;
-  --transition-speed: 0.3s;
+  --primary-color:black;
+  --secondary-color:white;
+  --ternary-color:rgb(188, 172, 76);
 
-  --z-header: 1000;
-  --z-modal: 2000;
+  --text-color1:black;
+  --text-color2:black;
+
+  --bg-color1:blue;
+  --bg-color2:red;
+
+  --border-color1:blue;
+  --border-color2:blue;
+
+  --btn-text-color1:red;
+  --btn-text-color2:red;
+
+  
+}
+
+.dark-theme{
+  --font-family: system-ui, Arial, sans-serif;
+  --font-family2: "Times New Roman", Georgia, serif;
+  --font-size-base: 16px;
+  --line-height-base: 1.5;
+
+  --nav-tab-font-family1:"Playfair Display", serif;
+  --nav-tab-font-family2:"Dancing Script", cursive;
+
+  --primary-color:white;
+  --secondary-color:black;
+  --ternary-color:rgb(188, 172, 76);;
+
+  --text-color1:black;
+  --text-color2:black;
+
+  --bg-color1:blue;
+  --bg-color2:red;
+
+  --border-color1:blue;
+  --border-color2:blue;
+
+  --btn-text-color1:red;
+  --btn-text-color2:red;
+
 }
 
 

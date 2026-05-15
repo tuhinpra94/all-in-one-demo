@@ -1,0 +1,14 @@
+
+.login-conainter{
+    display: grid;
+    position: relative;
+    align-items: center;
+    
+}
+.login-body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+}
